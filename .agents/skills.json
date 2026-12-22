@@ -1,10 +1,7 @@
 {
   "entries": [
     {
-      "path": "remotion-skills/skills"
-    },
-    {
-      "path": "threejs-skills/skills"
+      "path": ".agents/skills"
     }
   ]
 }
